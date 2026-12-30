@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Rust 编译产物
+bt-widget-rs/target/
+
+# 打包后的可执行文件（体积大，建议走 Releases 发布）
+*.exe
+*.py
+
+# 运行时数据与日志
+data/
+log/
+*.tmp
+*.log
